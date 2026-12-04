@@ -1,0 +1,1 @@
+{"trade_date":"2026-12-04","generated_at":"2026-12-05 00:49","status":"final","fund":true,"exp":true,"market":{"KOSPI":{"chg":-5.01,"m":"D","ma50":-8.1},"KOSDAQ":{"chg":-5.92,"m":"D","ma50":-5.4}},"config":{"top_n":10,"min_rs":70,"min_amount_eok":20,"stop_pct":7,"target_pct":20,"fee_pct":0.25},"cands":[]}
